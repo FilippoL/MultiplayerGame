@@ -4,7 +4,7 @@ The start of a 2D game in Unity (2018.1.6f1). It holds the project setup, a samp
 
 ## Status
 
-Early prototype, abandoned in 2018. There are no scripts, so there is no gameplay and, despite the name, no networking yet.
+Old, early prototype, abandoned in 2018. There are no scripts, so there is no gameplay and, despite the name, no networking yet.
 
 ## Opening it
 
